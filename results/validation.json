@@ -1,0 +1,72 @@
+{
+  "model": "DeepSeek-V4.1-Flash",
+  "modelscope_revision": "55f597c92cc1d1d307450ffc84869c90f4834360",
+  "platform": {
+    "device": "8 × Ascend 950DT",
+    "vllm": "v0.27.1",
+    "vllm_ascend": "v0.27.1rc1",
+    "runner": "V2",
+    "tensor_parallel_size": 1,
+    "data_parallel_size": 8,
+    "expert_parallel": true,
+    "kv_cache_dtype": "bfloat16",
+    "graph_mode": "FULL_DECODE_ONLY"
+  },
+  "context_1m": {
+    "record": "4096-completed-20261120.json",
+    "dspark": false,
+    "max_num_batched_tokens": 4096,
+    "usage": {
+      "prompt_tokens": 1048400,
+      "total_tokens": 1048576,
+      "completion_tokens": 176
+    },
+    "finish_reason": "length"
+  },
+  "dspark_5": {
+    "record": "REPORT-20261125.md §3",
+    "run": "v17",
+    "prompt_tokens": 51,
+    "proposals": 113,
+    "proposed_tokens": 565,
+    "accepted_tokens": 229,
+    "accepted_fraction": 0.40530973451327434
+  },
+  "dspark_5_long_request": {
+    "record": "long-request-outcome.json / t231_d",
+    "candidate_tree_prefix": "f20563f6",
+    "usage": {
+      "prompt_tokens": 231216,
+      "total_tokens": 231225,
+      "completion_tokens": 9
+    },
+    "finish_reason": "stop",
+    "codes_in_order": true
+  },
+  "gpqa_diamond_single_pass": {
+    "record": "final_items.json and REPORT-20261125.md §8.5–8.6",
+    "run": "run-20261125_145625",
+    "candidate_tree_prefix": "27fbfe15",
+    "protocol_sha256": "ad0dcc402f0ae29990bebfc80c590cb78439a6a77bdba17b7e003d41aa97c985",
+    "dataset_source": "ModelScope",
+    "evaluator": "EvalScope 1.14.1",
+    "dspark_speculative_tokens": 5,
+    "max_model_len": 1048576,
+    "max_tokens": 262144,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "seed": 1024,
+    "thinking": true,
+    "stream": true,
+    "client_concurrency": 128,
+    "questions": 198,
+    "submitted_once": 198,
+    "finish_stop": 198,
+    "correct": 179,
+    "accuracy": 0.9040404040404041,
+    "duration_hours": 14,
+    "output_tokens_max": 85933,
+    "output_tokens_total": 1732928,
+    "graph_replays_per_worker_after_run": 59476
+  }
+}
